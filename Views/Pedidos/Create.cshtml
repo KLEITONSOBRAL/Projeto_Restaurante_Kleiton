@@ -1,0 +1,2 @@
+@model Pedido
+<h2>Novo pedido</h2><form asp-action="Create" asp-route-id="@Model.Id" method="post" class="col-md-6"><div asp-validation-summary="All" class="text-danger"></div><div class="mb-3"><label asp-for="ClienteId" class="form-label"></label><select asp-for="ClienteId" asp-items="ViewBag.Clientes" class="form-select"><option value="">Selecione</option></select></div><button class="btn btn-primary">Salvar</button> <a asp-action="Index" class="btn btn-secondary">Voltar</a></form>

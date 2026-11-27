@@ -1,0 +1,2 @@
+@model Produto
+<h2>Detalhes</h2><dl><dt>Nome</dt><dd>@Model.Nome</dd><dt>Preço</dt><dd>@Model.Preco.ToString("C", System.Globalization.CultureInfo.GetCultureInfo("pt-BR"))</dd><dt>Categoria</dt><dd>@(Model.Categoria?.Nome)</dd></dl><a asp-action="Index" class="btn btn-secondary">Voltar</a>

@@ -1,0 +1,2 @@
+@model Pedido
+<h2>Excluir pedido nº @Model.Id</h2><p>Deseja excluir o pedido e todos os seus itens?</p><p>Cliente: @(Model.Cliente?.Nome)</p><form asp-action="Delete" asp-route-id="@Model.Id" method="post"><button class="btn btn-danger">Excluir</button> <a asp-action="Index" class="btn btn-secondary">Cancelar</a></form>

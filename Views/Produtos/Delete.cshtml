@@ -1,0 +1,3 @@
+@model Produto
+<h2>Excluir produto</h2><p>Deseja excluir este registro?</p><dl><dt>Nome</dt><dd>@Model.Nome</dd><dt>Preço</dt><dd>@Model.Preco.ToString("C", System.Globalization.CultureInfo.GetCultureInfo("pt-BR"))</dd><dt>Categoria</dt><dd>@(Model.Categoria?.Nome)</dd></dl>
+<form asp-action="Delete" asp-route-id="@Model.Id" method="post"><div asp-validation-summary="All" class="text-danger"></div><button class="btn btn-danger">Excluir</button> <a asp-action="Index" class="btn btn-secondary">Cancelar</a></form>
